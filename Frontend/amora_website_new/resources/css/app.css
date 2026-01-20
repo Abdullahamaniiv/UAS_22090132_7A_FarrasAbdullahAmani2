@@ -1,0 +1,6 @@
+@import "tailwindcss";
+
+/* custom font / smoothing */
+body {
+    font-family: Inter, system-ui, sans-serif;
+}
